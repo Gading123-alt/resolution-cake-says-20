@@ -4,9 +4,9 @@
 [![rank](https://make.fun/badge/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6/Gading123-alt/resolution-cake-says-20/rank.svg)](https://make.fun/bounty/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6)
 [![reward](https://make.fun/badge/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6/Gading123-alt/resolution-cake-says-20/reward.svg)](https://make.fun/bounty/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6?utm_source=github&utm_medium=readme&utm_campaign=u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6)
 
-One funny line (148 of 160 characters) confessing a New Year's resolution
-already broken nine minutes in: half the frosted year got eaten, the cake
-now says "20", and a sister filmed the evidence for the family chat.
+One funny line (156 of 160 characters) confessing a New Year's resolution
+broken nine minutes in for the third year running: the frosted "26" got
+eaten off the "2026" cake, it now says "20", and a sister filmed the evidence.
 
 ## Run it
 

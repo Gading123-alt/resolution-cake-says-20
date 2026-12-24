@@ -1,10 +1,11 @@
 import os
 
-# 148 of the 160 allowed characters: resolution, breach, witness, evidence.
+# 156 of the 160 allowed characters: third-year ritual, nine-minute
+# breach, the eaten '26', witness, filmed evidence.
 LINE = (
-    "I swore off sugar at midnight; by 12:09 I'd eaten half the frosted "
-    "'2026' off my own cake, leaving just '20' while my sister filmed it "
-    "for evidence."
+    "Third year running, I swore off sugar at midnight; by 12:09 I'd "
+    "eaten the frosted '26' off my '2026' cake, leaving '20' while my "
+    "sister filmed the evidence."
 )
 
 
